@@ -2,6 +2,12 @@ name: "4.1 · CI"
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'scripts/**'
+      - '.github/workflows/ci.yml'
 
 permissions:
   contents: read
